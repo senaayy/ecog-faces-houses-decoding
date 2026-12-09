@@ -1,4 +1,4 @@
-# ECoG Video Watching
+# ECoG Faces vs Houses Decoding
 
 Bu proje, epilepsi hastalarından intrakraniyal olarak toplanan ECoG (elektrokortikografi)
 sinyallerinden, izlenen görsel uyaranın kategorisinin (yüz mü, ev mi) dekode edilmesini
@@ -34,9 +34,9 @@ asıl belirleyici olan, modelin öğrendiği kanal×bant kombinasyonları.
 ## Amaç
 
 - Ham ECoG (.mat) kayıtlarını işlenebilir hale getirmek
-- Video içerik kategorilerini ECoG kayıtlarıyla zamansal olarak hizalamak/etiketlemek
+- Uyaran kategorilerini (yüz / ev) ECoG kayıtlarıyla zamansal olarak hizalamak/etiketlemek
 - Sinyalden ayırt edici özellikler çıkarmak ve en bilgilendirici olanları seçmek
-- Video içerik kategorisini sınıflandıran modeller eğitmek
+- Görsel kategoriyi (yüz / ev) sınıflandıran modeller eğitmek
 - Model performansını değerlendirmek ve literatürdeki (SOTA) sonuçlarla karşılaştırmak
 - Sonuçları görselleştirmek ve raporlamak
 
